@@ -1,5 +1,0 @@
-## Tank Models
-```
-%MODELROOT%
- - Turret
-```
